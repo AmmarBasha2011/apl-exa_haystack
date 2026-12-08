@@ -1,0 +1,20 @@
+{
+  "name": "exa_haystack",
+  "package": "exa-haystack",
+  "version": "1.0.0",
+  "title": "مكتبة exa_haystack — مكتبة haystack_integrations للغة APL للغة APL",
+  "description": "مكتبة haystack_integrations للغة APL. كلمات عربية للغة APL تلف حزمة haystack_integrations.",
+  "entry": "exa_haystack_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "exa-haystack"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "exa_haystack"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-exa_haystack"
+}
